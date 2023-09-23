@@ -1,5 +1,6 @@
 # Maven
-Note: This uses github packages which requires some setup. [Documentation](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry)
+Note: This uses github packages which requires some setup. [Documentation](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry).
+Or you can just download the jars and add them to your project that way.
 
 ## Add Repository
 ```xml
